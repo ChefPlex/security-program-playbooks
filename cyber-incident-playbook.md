@@ -340,7 +340,7 @@ Every incident has a ticket from Phase 2 onward. It extends the Incident Classif
 | Incident Type | |
 | Data Classification | |
 | Systems Affected | |
-| Incident Status | Open / Contained / Resolved |
+| Incident Status | Open / Contained / Resolved / Closed |
 | IC and Response Team Lead | |
 | Legal Contact | |
 | Date/Time Contained | |
