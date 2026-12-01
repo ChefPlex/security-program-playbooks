@@ -14,6 +14,8 @@
 
 Be specific about the risk of not doing it. "Increased risk" is not useful. "A successful credential stuffing attack against our administrative accounts could result in unauthorized access to customer data across all tenants" is useful. Quantifying the risk - even roughly - helps with prioritization and resource justification. A worked example is in the [sample security intake](examples/sample-security-intake.md).
 
+Say in the charter what done looks like and who accepts it. That gives the program a defined close from the day it starts.
+
 ### 2. Name the compliance driver and the reporting clocks at intake
 
 Security programs often have external forcing functions - a compliance deadline, an audit finding, a regulatory change, a contractual obligation. Identify them at intake. They drive timeline constraints that are non-negotiable, and they need to be built into the plan from day one, not retrofitted later.

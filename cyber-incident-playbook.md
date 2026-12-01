@@ -214,7 +214,7 @@ Each phase gives the IC's command work, then the response team's tasks inside it
 | **Deliverables** | Post-Incident Review report, updated Battle Rhythm/playbook, Exercise Roadmap |
 | **Exit criteria** | Post-Incident Review complete, actions assigned, next exercise scheduled |
 
-The follow-up phase is the one most organizations skip or rush. It is also the one that determines whether the next incident goes better or worse.
+The follow-up phase is the one most organizations skip or rush. It is also the one that determines whether the next incident goes better or worse. When the exit criteria are met, record the close time on the incident ticket, and track the assigned actions to completion from there.
 
 **Response team tasks**
 - **Meet** after the investigation and communication are complete to review whether all appropriate response steps were taken, whether the investigation and reporting were adequate, what more is needed to prevent recurrence, and the final response with senior management.

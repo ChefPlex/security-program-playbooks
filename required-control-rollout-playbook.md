@@ -312,7 +312,8 @@ control is part of the product.
 At close-out, hand over three things with named owners: the exception process and its weekly
 report, the support runbook, and the adoption and abuse measures. It is normal for the program lead to
 hand off after the main delivery. A second phase, such as extending the same control to a
-new feature or tightening it, is a new program with its own sequence.
+new feature or tightening it, is a new program with its own sequence. Capture the lessons learned
+from each wave before the team moves on, so the next rollout starts from them.
 
 ### Where this breaks
 

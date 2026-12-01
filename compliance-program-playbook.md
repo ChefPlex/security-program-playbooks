@@ -167,6 +167,7 @@ The report, certificate or audit sign-off isn't the end of the program if the fr
 - Document what evidence collection needs to become steady-state operations rather than a program activity
 - Transfer control ownership from the program to whoever will maintain it long-term
 - Set the calendar for the next audit cycle now, not when it's six weeks away
+- Capture the lessons learned from this cycle, so the next one starts from them
 
 A compliance program that ends at the report and has no owner for the next cycle will be starting from scratch again next year.
 

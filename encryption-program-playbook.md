@@ -523,6 +523,8 @@ an owner.
 **Keeping a program manager on a tail that doesn't need one is its own kind of failure.** When the
 remaining work no longer justifies coordination, the coordination should stop. Reading that moment
 correctly, and saying so rather than defending headcount, is part of running the program well.
+Before the program manager comes off, write down the lessons learned, so the next program starts
+from them.
 
 ---
 

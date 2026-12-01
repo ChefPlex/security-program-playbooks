@@ -243,6 +243,8 @@ Plans tested (versions):  Approved by:            Date approved:
 - **Every finding gets an owner and a date.** Without both, it will not get done.
 - **Re-test the important ones.** The next exercise should put the room back in front of the top
   findings to show they were fixed.
+- **Close the exercise when the follow-up is done.** That is when the plan carries its new version
+  and each finding is closed or carried into the next exercise.
 
 ---
 
